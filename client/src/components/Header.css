@@ -1,0 +1,14 @@
+.header {
+  background-color: transparent;
+  padding: 15px 20px;
+  position: sticky;
+  top: 0;
+    display: flex;
+}
+.header-title {
+  margin: 10;
+  font-size: 1.5rem;
+  color: #333;
+}
+
+
